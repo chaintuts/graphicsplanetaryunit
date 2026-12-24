@@ -1,0 +1,18 @@
+[package]
+name = "graphicsplanetaryunit"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[[bin]]
+name = "graphicsplanetaryunit"
+path = "src/main.rs"
+
+[dependencies]
+glfw = "0.63.0"
+pollster = "1.0.3"
+wgpu = "30.0.2"
+bytemuck = { version = "1.24", features = [ "derive" ] }
+glam = "0.34.3"
+cgmath = "0.18.0"
+image = "0.25.10"
